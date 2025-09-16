@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Crack Menu By NguyenThanh</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: url("dog.jpg") no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .menu {
+      max-width: 420px;
+      width: 100%;
+      background: rgba(20, 20, 30, 0.7);
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.9);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255,255,255,0.15);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 26px;
+      font-family: 'Rajdhani', sans-serif;
+      font-weight: 700;
+      background: linear-gradient(90deg, #ff1744, #2979ff, #8e24aa);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 12px rgba(255, 23, 68, 0.7), 
+                   0 0 18px rgba(41, 121, 255, 0.6),
+                   0 0 25px rgba(142, 36, 170, 0.6);
+    }
+    .item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 16px 0;
+      padding: 14px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 12px;
+      font-size: 18px;
+      font-weight: 500;
+      transition: all 0.3s;
+    }
+    .item:hover {
+      background: rgba(255,255,255,0.18);
+      transform: translateY(-2px);
+      box-shadow: 0 0 12px rgba(255,255,255,0.2);
+    }
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 54px;
+      height: 28px;
+    }
+    .switch input {opacity: 0;}
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-color: rgba(255,255,255,0.25);
+      transition: 0.4s;
+      border-radius: 28px;
+    }
+    .slider:before {
+      content: "";
+      position: absolute;
+      height: 22px;
+      width: 22px;
+      left: 3px;
+      bottom: 3px;
+      background-color: white;
+      transition: 0.4s;
+      border-radius: 50%;
+    }
+    input:checked + .slider {
+      background: linear-gradient(90deg, #ff1744, #2979ff, #8e24aa);
+      box-shadow: 0 0 15px rgba(255,23,68,0.8), 
+                  0 0 18px rgba(41,121,255,0.7), 
+                  0 0 22px rgba(142,36,170,0.7);
+    }
+    input:checked + .slider:before {
+      transform: translateX(26px);
+    }
+    .file-input, .select-input {
+      margin-top: 12px;
+      padding: 12px;
+      width: 100%;
+      border-radius: 10px;
+      border: none;
+      background: rgba(255,255,255,0.15);
+      color: white;
+      font-size: 16px;
+    }
+    .file-input:hover, .select-input:hover {
+      background: rgba(255,255,255,0.25);
+    }
+    .notification {
+      position: fixed;
+      top: 20px;
+      right: -320px;
+      background: rgba(25,25,35,0.9);
+      padding: 12px 15px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 280px;
+      border-left: 4px solid #ff1744;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+      transition: all 0.4s cubic-bezier(0.175,0.885,0.32,1.275);
+      backdrop-filter: blur(10px);
+      font-size: 14px;
+      z-index: 100;
+    }
+    .notification.show {
+      right: 20px;
+    }
+    .notification .icon {
+      font-size: 16px;
+      width: 28px;
+      height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: linear-gradient(90deg, #ff1744, #2979ff, #8e24aa);
+      box-shadow: 0 0 12px rgba(255,23,68,0.7),
+                  0 0 15px rgba(41,121,255,0.6),
+                  0 0 18px rgba(142,36,170,0.6);
+    }
+  </style>
+</head>
+<body>
+  
+</body>
+</html>
+  </style>
+</head>
+<body>
+  <div class="menu">
+    <h2>Menu Crack By TienThanh</h2>
+    
+    <div class="item">
+      <span>Support File</span>
+      <label class="switch">
+        <input type="checkbox" onchange="toggleFeature(this, 'Support File')">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="item">
+      <span>AimLock</span>
+      <label class="switch">
+        <input type="checkbox" onchange="toggleFeature(this, 'AimLock')">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="item">
+      <span>Sensivity</span>
+      <label class="switch">
+        <input type="checkbox" onchange="toggleFeature(this, 'Sensivity')">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="item">
+      <span>Bost Fps</span>
+      <label class="switch">
+        <input type="checkbox" onchange="toggleFeature(this, 'Bost Fps')">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="item">
+      <span>ShotLock Trick</span>
+      <label class="switch">
+        <input type="checkbox" onchange="toggleFeature(this, 'ShotLock Trick')">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="item">
+      <span>Tối Ưu Máy</span>
+      <label class="switch">
+        <input type="checkbox" onchange="toggleFeature(this, 'Tối Ưu Máy')">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="item">
+      <span>Tối Ưu Game</span>
+      <label class="switch">
+        <input type="checkbox" onchange="toggleFeature(this, 'Tối Ưu Game')">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <h3>Chọn file:</h3>
+    <input type="file" class="file-input">
+
+    <h3>Chọn Game Để Chơi:</h3>
+    <select class="select-input">
+      <option value="ff">Free Fire Thường</option>
+      <option value="ffmax">Free Fire Max</option>
+    </select>
+  </div>
+
+  
+  <div class="notification" id="notification">
+    <div class="icon"><i class="fas fa-check"></i></div>
+    <div class="message" id="notification-message"></div>
+  </div>
+
+  <script>
+    function toggleFeature(checkbox, featureName) {
+      const isEnabled = checkbox.checked;
+      showNotification(`${featureName} đã ${isEnabled ? 'bật' : 'tắt'}`);
+    }
+
+    function showNotification(message) {
+      const notification = document.getElementById('notification');
+      const notificationMessage = document.getElementById('notification-message');
+      notificationMessage.textContent = message;
+      notification.classList.add('show');
+      setTimeout(() => {
+        notification.classList.remove('show');
+      }, 2500);
+    }
+  </script>
+</body>
+</html>
